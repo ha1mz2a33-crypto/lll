@@ -1,0 +1,413 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HAMZA DEVELOPER</title>
+<meta name="description" content="حمزة مختار - تصميم وبرمجة مواقع إلكترونية احترافية">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080f20;
+  color: white;
+  line-height: 1.8;
+  overflow-x: hidden;
+}
+
+header {
+  background: #101b31;
+  padding: 20px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #263c5b;
+}
+
+.logo {
+  color: #00b7ff;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: #00b7ff;
+}
+
+.hero {
+  min-height: 85vh;
+  padding: 80px 7%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: radial-gradient(circle at top, #12335a, #080f20 65%);
+}
+
+.hero-content {
+  max-width: 800px;
+  animation: appear 1s ease;
+}
+
+.hero h1 {
+  font-size: clamp(35px, 7vw, 65px);
+  line-height: 1.5;
+}
+
+.blue {
+  color: #00b7ff;
+}
+
+.hero p {
+  color: #bac9dc;
+  font-size: 17px;
+  margin: 20px 0 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  border-radius: 9px;
+  text-decoration: none;
+  margin: 7px;
+  transition: .3s;
+  font-weight: bold;
+}
+
+.primary {
+  background: #00b7ff;
+  color: #06101e;
+}
+
+.secondary {
+  border: 1px solid #00b7ff;
+  color: #00b7ff;
+}
+
+.btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 25px #00b7ff55;
+}
+
+section {
+  padding: 75px 7%;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.title h2 {
+  color: #00b7ff;
+  font-size: 32px;
+}
+
+.title p {
+  color: #9eb0c8;
+  margin-top: 8px;
+}
+
+.about {
+  max-width: 850px;
+  margin: auto;
+  padding: 30px;
+  background: #111d32;
+  border: 1px solid #263c5b;
+  border-radius: 15px;
+  text-align: center;
+  color: #cbd5e1;
+  line-height: 2.2;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 25px;
+  background: #111d32;
+  border: 1px solid #263c5b;
+  border-radius: 15px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #00b7ff;
+  box-shadow: 0 10px 30px #00b7ff18;
+}
+
+.card .icon {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  color: #00b7ff;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #bac9dc;
+  font-size: 14px;
+}
+
+.card a {
+  color: #00b7ff;
+  display: inline-block;
+  margin-top: 15px;
+  text-decoration: none;
+}
+
+.contact {
+  text-align: center;
+  background: #101b31;
+}
+
+footer {
+  padding: 25px;
+  text-align: center;
+  color: #8295ad;
+  border-top: 1px solid #263c5b;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: .8s;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero {
+    min-height: 75vh;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">HAMZA DEVELOPER</div>
+
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#about">من أنا</a>
+    <a href="#services">خدماتي</a>
+    <a href="#projects">أعمالي</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+
+    <h1>
+      أنا <span class="blue">HAMZA DEVELOPER</span>
+      <br>
+      أصنع أفكارك على الإنترنت
+    </h1>
+
+    <p>
+      حمزة مختار عبد الرحيم.
+      مهتم بتصميم وبرمجة المواقع الإلكترونية
+      وبناء مواقع عصرية للمطاعم والمحلات والمشاريع.
+    </p>
+
+    <a href="#projects" class="btn primary">
+      شاهد أعمالي
+    </a>
+
+    <a href="#contact" class="btn secondary">
+      تواصل معي
+    </a>
+
+  </div>
+</section>
+
+<section id="about" class="reveal">
+  <div class="title">
+    <h2>من أنا؟</h2>
+    <p>تعرف عليّ أكثر</p>
+  </div>
+
+  <div class="about">
+    أنا حمزة مختار عبد الرحيم، مهتم بمجال تصميم
+    وبرمجة المواقع الإلكترونية.
+
+    أحب تعلم التكنولوجيا وتحويل الأفكار إلى مواقع
+    احترافية تساعد المشاريع على الظهور بشكل مميز
+    على الإنترنت.
+  </div>
+</section>
+
+<section id="services" class="reveal">
+  <div class="title">
+    <h2>خدماتي</h2>
+    <p>إيه اللي أقدر أقدمه لمشروعك؟</p>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="icon">🍔</div>
+      <h3>مواقع المطاعم</h3>
+      <p>تصميم مواقع تعرض المنيو والوجبات والأسعار.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🛍️</div>
+      <h3>مواقع المحلات</h3>
+      <p>عرض المنتجات والخدمات بشكل احترافي.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🏢</div>
+      <h3>مواقع الشركات</h3>
+      <p>مواقع تعريفية للشركات والمشاريع الصغيرة.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📱</div>
+      <h3>تصميم متجاوب</h3>
+      <p>مواقع مناسبة للموبايل والكمبيوتر.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="projects" class="reveal">
+  <div class="title">
+    <h2>أعمالي</h2>
+    <p>شوف نماذج من مشاريعي</p>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="icon">🍗</div>
+      <h3>CRISPY HOUSE</h3>
+      <p>
+        نموذج تجريبي لموقع مطعم فرايد تشيكن،
+        يحتوي على منيو وسلة طلبات.
+      </p>
+
+      <a href="https://ha1mz2a33-crypto.github.io/crispy1/"
+         target="_blank"
+         rel="noopener">
+        مشاهدة الموقع ←
+      </a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🚀</div>
+      <h3>مشاريع قادمة</h3>
+      <p>المزيد من المشاريع والتصميمات قريباً.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="contact reveal">
+  <div class="title">
+    <h2>خلينا نشتغل مع بعض</h2>
+    <p>عندك مشروع وعايز تعمله موقع؟ كلمني.</p>
+  </div>
+
+  <a class="btn primary"
+     href="https://wa.me/201115255621?text=السلام%20عليكم%20يا%20حمزة،%20عايز%20أستفسر%20عن%20تصميم%20موقع"
+     target="_blank"
+     rel="noopener">
+    تواصل معي على واتساب 💬
+  </a>
+</section>
+
+<footer>
+  <p>© 2027 HAMZA DEVELOPER</p>
+  <p>Designed with ❤️ by Hamza Mokhtar</p>
+</footer>
+
+<script>
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
+</script>
+
+</body>
+</html>
